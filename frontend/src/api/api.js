@@ -17,6 +17,24 @@ export const uploadInvoice = async (file) => {
   return response.data;
 };
 
+export const uploadBatchInvoices = async (files) => {
+  const formData = new FormData();
+  Array.from(files).forEach((file) => {
+    formData.append('files', file);
+  });
+  const response = await api.post('/upload/batch', formData, {
+    headers: {
+      'Content-Type': 'multipart/form-data',
+    },
+  });
+  return response.data;
+};
+
+export const getBatchJobStatus = async (jobId) => {
+  const response = await api.get(`/upload/jobs/${jobId}`);
+  return response.data;
+};
+
 export const getInvoices = async () => {
   const response = await api.get('/invoices');
   return response.data;
@@ -27,9 +45,25 @@ export const getMetrics = async () => {
   return response.data;
 };
 
+export const getInsightsSummary = async (refresh = false) => {
+  const response = await api.get('/insights/summary', {
+    params: refresh ? { refresh: true } : {},
+  });
+  return response.data;
+};
+
+export const updateAndApproveInvoice = async (id, payload) => {
+  const response = await api.patch(`/invoices/${id}`, payload);
+  return response.data;
+};
+
 export const deleteInvoice = async (id) => {
   const response = await api.delete(`/invoices/${id}`);
   return response.data;
+};
+
+export const getInvoiceFileUrl = (id) => {
+  return `${API_URL}/invoices/${id}/file`;
 };
 
 export const getExportCsvUrl = () => {

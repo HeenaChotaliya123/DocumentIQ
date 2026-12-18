@@ -1,0 +1,74 @@
+[
+  {
+    "filename": "std_01_acme.pdf",
+    "layout": "standard_digital",
+    "vendor_name": "Acme Corporation",
+    "invoice_number": "INV-2025-101",
+    "date": "2025-01-15",
+    "tax_amount": 42.5,
+    "total_amount": 542.5
+  },
+  {
+    "filename": "std_02_nexus_office.pdf",
+    "layout": "standard_digital",
+    "vendor_name": "Nexus Office Supplies",
+    "invoice_number": "INV-2025-102",
+    "date": "2025-02-10",
+    "tax_amount": 24.0,
+    "total_amount": 324.0
+  },
+  {
+    "filename": "std_03_metro_power.pdf",
+    "layout": "standard_digital",
+    "vendor_name": "Metro Power Utilities",
+    "invoice_number": "INV-2025-103",
+    "date": "2025-03-04",
+    "tax_amount": 18.0,
+    "total_amount": 218.0
+  },
+  {
+    "filename": "alt_04_northstar_consulting.pdf",
+    "layout": "nonstandard_digital",
+    "vendor_name": "Northstar Advisory Group",
+    "invoice_number": "NS-8841",
+    "date": "2025-03-19",
+    "tax_amount": 150.0,
+    "total_amount": 1650.0
+  },
+  {
+    "filename": "alt_05_cloudpulse_saas.pdf",
+    "layout": "nonstandard_digital",
+    "vendor_name": "CloudPulse Systems",
+    "invoice_number": "CP-2025-44",
+    "date": "2025-04-02",
+    "tax_amount": 36.0,
+    "total_amount": 436.0
+  },
+  {
+    "filename": "alt_06_apex_travel.pdf",
+    "layout": "nonstandard_digital",
+    "vendor_name": "Apex Corporate Travel",
+    "invoice_number": "TRV-7092",
+    "date": "2025-04-18",
+    "tax_amount": 54.0,
+    "total_amount": 654.0
+  },
+  {
+    "filename": "scan_07_brightware_software.png",
+    "layout": "image_png",
+    "vendor_name": "BrightWare Software Ltd",
+    "invoice_number": "BW-3309",
+    "date": "2025-05-06",
+    "tax_amount": 45.0,
+    "total_amount": 545.0
+  },
+  {
+    "filename": "scan_08_summit_services.pdf",
+    "layout": "scanned_pdf",
+    "vendor_name": "Summit Legal Services",
+    "invoice_number": "SL-9920",
+    "date": "2025-05-21",
+    "tax_amount": 90.0,
+    "total_amount": 990.0
+  }
+]

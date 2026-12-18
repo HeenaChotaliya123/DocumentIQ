@@ -18,6 +18,7 @@ build/
 
 # PDF mock invoices (generated locally)
 backend/mock_invoices/
+backend/uploads/
 
 # ========================
 # Node.js / Frontend
